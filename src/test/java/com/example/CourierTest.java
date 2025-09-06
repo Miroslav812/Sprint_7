@@ -35,7 +35,7 @@ public class CourierTest extends TestBase {
                 .request(method, endpoint);
     }
 
-    @Step("Удаление курьера с id={courierId}")
+    @Step("Удаление   курьера  с id={courierId}")
     private void deleteCourier(int courierId) {
         request("DELETE", "/api/v1/courier/" + courierId, "")
                 .then()
