@@ -34,7 +34,7 @@ public class OrderTest extends TestBase {
         });
     }
 
-    @Step("Создание заказа с цветом: {description}")
+    @Step("Создание  заказа  с цветом: {description}")
     private Response createOrder(String requestBody) {
         return given()
                 .filter(new AllureRestAssured()) // Allure логирует запрос

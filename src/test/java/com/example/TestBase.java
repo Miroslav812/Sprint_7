@@ -13,7 +13,7 @@ public class TestBase {
     protected static final String BASE_URI = "https://qa-scooter.praktikum-services.ru";
 
     static {
-        // Отключаем логирование AllureLifecycle, чтобы не было ошибок в логах
+        //      Отключаем логирование AllureLifecycle, чтобы не было ошибок в логах
         Logger allureLogger = (Logger) LoggerFactory.getLogger("io.qameta.allure.AllureLifecycle");
         allureLogger.setLevel(Level.OFF);
     }

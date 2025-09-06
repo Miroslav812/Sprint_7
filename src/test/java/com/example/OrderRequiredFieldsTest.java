@@ -10,7 +10,7 @@ import static io.restassured.RestAssured.given;
 
 public class OrderRequiredFieldsTest extends TestBase {
 
-    @Step("Создание заказа с неполными данными")
+    @Step("Создание   заказа  с неполными данными")
     private Response createOrder(String requestBody) {
         return given()
                 .filter(new AllureRestAssured()) // Allure фиксирует шаг
